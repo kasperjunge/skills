@@ -43,6 +43,10 @@ Most skills here give the agent a well-known concept to reason with, such as Job
 - **[flywheel](./skills/leadership/flywheel/SKILL.md)**: Jim Collins's flywheel. Use it to design or review how a business or team builds momentum, or to understand why growth compounds or stalls.
 - **[theory-of-constraints](./skills/theory-of-constraints/SKILL.md)**: Eliyahu Goldratt's Theory of Constraints: the five focusing steps, drum-buffer-rope, the thinking processes, and critical chain. Use it when work is slow or stuck, or to decide where to improve a system, team, or pipeline.
 
+### Data and ML
+
+- **[tekst-klassifikation](./skills/tekst-klassifikation/SKILL.md)**: a Danish vocabulary and syntax for defining text annotation and classification tasks as an annotation schema. Use it to define, describe or discuss what annotators should mark in a set of documents.
+
 ### Engineering
 
 - **[the-algorithm](./skills/the-algorithm/SKILL.md)**: Elon Musk's five-step process: question requirements, delete, simplify, accelerate, then automate. Use it to challenge unnecessary work before optimizing or automating it.
